@@ -13,4 +13,15 @@
       <image:title>Code parrainage The Bradery : 15€ offerts sur ta première commande</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.the-bradery-code-promo.fr/parrainage-the-bradery.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.the-bradery-code-promo.fr/parrainage-the-bradery.html" />
+    <image:image>
+      <image:loc>https://www.the-bradery-code-promo.fr/images/the-bradery-code-promo.jpg</image:loc>
+      <image:title>Parrainage The Bradery : 15€ pour le filleul, jusqu'à 25€ pour le parrain</image:title>
+    </image:image>
+  </url>
 </urlset>
