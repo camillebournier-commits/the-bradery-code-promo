@@ -24,4 +24,15 @@
       <image:title>Parrainage The Bradery : 15€ pour le filleul, jusqu'à 25€ pour le parrain</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.the-bradery-code-promo.fr/programme-fidelite-the-club.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://www.the-bradery-code-promo.fr/programme-fidelite-the-club.html" />
+    <image:image>
+      <image:loc>https://www.the-bradery-code-promo.fr/images/the-bradery-code-promo.jpg</image:loc>
+      <image:title>The Club The Bradery : fonctionnement des Brads, paliers et avantages</image:title>
+    </image:image>
+  </url>
 </urlset>
